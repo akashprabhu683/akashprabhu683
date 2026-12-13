@@ -1,213 +1,110 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hi%2C+I%27m+Akash+Prabhu;Frontend+Developer;Building+Practical+Web+Experiences;Exploring+Full-Stack+Development+%26+AI" alt="Typing SVG" />
+# Akash Prabhu P
 
-<br/>
+**B.E. Computer Science & Engineering Student · Frontend-Focused Developer**
 
-**Computer Science Engineering Student · Frontend Developer · Exploring Full-Stack Development**
+Building responsive web interfaces and practical full-stack applications.
+
+[Portfolio](https://akashprabhu-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/akash-daniel-prabhu/) · [Email](mailto:akashprabhu0302@gmail.com)
 
 </div>
 
-```bash
-$ whoami
-> Akash Prabhu — CSE student and frontend developer
-
-$ currently
-> Building practical web applications and expanding into full-stack development & AI
-```
-
 ---
 
-## 👨‍💻 About Me
+## About
 
-I'm a Computer Science Engineering student passionate about building practical, user-focused web applications. I started with frontend development and have built a strong foundation in creating responsive and modern user interfaces.
+I'm a Computer Science and Engineering student at Jaya Engineering College (Anna University, Regulation 2021), currently focused on frontend development and expanding through full-stack project work.
 
-Currently, I'm expanding my knowledge toward full-stack development while exploring Artificial Intelligence and its practical applications.
+My primary tools are **React, Next.js, TypeScript and Tailwind CSS**. Through independent, collaborative, institutional and internship-task projects, I've also worked with **Node.js, Express, Fastify, PostgreSQL, Prisma, Firebase and Supabase**.
 
----
+I use AI-assisted development as part of my workflow, alongside code review, debugging, functional testing and Git-based collaboration. I'm interested in software engineering opportunities where I can keep strengthening my implementation and problem-solving skills.
 
-## 🚀 What I'm Currently Working On
-
-- 🌐 Building practical web applications
-- ⚡ Exploring full-stack development
-- 🗄️ Learning more about databases and backend technologies
-- 🤖 Exploring Artificial Intelligence and its practical applications
-- 🏆 Participating in hackathons and technical projects
-- 📚 Continuously improving my development skills
-
----
-
-## 🛠️ Technologies & Tools
+## Technical Focus
 
 **Frontend**
+- HTML5, CSS3, JavaScript, TypeScript
+- React, Next.js, Tailwind CSS
+- Responsive interface development
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-</p>
+**Backend & Data — Project Experience**
+- Node.js, Express.js, Fastify, REST APIs
+- PostgreSQL, Prisma
+- Firebase Authentication, Cloud Firestore, Supabase
 
-**Development Tools**
+**Tools & Workflow**
+- Git, GitHub, Vite, Expo
+- Vercel, Render
+- AI-assisted implementation, debugging and functional testing
 
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm" />
-</p>
+**Programming Foundations**
+- C, C++, Python
 
-**Currently Expanding Into**
+## Selected Projects
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Databases-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="Databases" />
-</p>
+### EMS — Herbal & Natural Medicine Dispensary Management System
+An independently developed click-and-collect management platform with a customer storefront, admin portal, Express APIs, Firebase-backed inventory and order workflows, notifications and Android WebView integration. Customers collect and pay in person; online payment processing is not included.
 
----
+- **Stack:** React, TypeScript, Vite, Tailwind CSS, Express, Firebase
+- [Source code](https://github.com/akashprabhu683/EMS)
+- [Customer storefront](https://ecommerce-storefront-client.vercel.app/)
 
-## 💻 Featured Projects
+### Privacy Leak Detector
+A privacy-focused application that detects explicit sensitive data and risky combinations across messages. Supports English, Tamil and Tanglish, document/image analysis, deterministic detection and optional AI-assisted rewriting.
 
-### 🔐 Privacy Leak Detector
+- **Stack:** JavaScript, Vite, Python, FastAPI
+- [Source code](https://github.com/akashprabhu683/Privacy-Leak-Detector)
+- [Live application](https://privacy-leak-detector.vercel.app/)
 
-Privacy Leak Detector is a privacy-focused web application developed during **Vynorae 2026**. It helps users identify potentially sensitive information in messages before sharing them.
+### Jaya Group ERP — Institutional ERP Contribution
+Contributed to core entities and relationships, role-based access controls, period-wise attendance, substitutions, holiday/working-day management, student transfer certificates and class/CC workflows for a centralized ERP designed for the Jaya Group of Institutions. Development is complete; institutional implementation is planned for a subsequent semester.
 
-The project focuses on detecting privacy risks while allowing users to remain in control of the content they choose to analyze.
+- [Project overview](https://jayaerp.vercel.app/)
 
-**Tech:** HTML5 · CSS3 · JavaScript · Python · FastAPI
+### Campus ERP — Faculty Attendance Module
+A collaborative faculty attendance module within a wider campus ERP ecosystem. Contributed to attendance business-rule design, PostgreSQL/Prisma foundation and frontend/API integration. The module remains in development and testing.
 
-<p>
-  <a href="https://privacy-leak-detector.vercel.app/">
-    <strong>Live Demo →</strong>
-  </a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/akashprabhu683/Privacy-Leak-Detector">
-    <strong>View on GitHub →</strong>
-  </a>
-</p>
+- **Stack:** React Native, Expo, TypeScript, Fastify, PostgreSQL, Prisma
+- [Repository](https://github.com/akashprabhu683/ERP-PVT)
 
-### 🌐 Personal Portfolio
+### Medislot — Smart Clinic Appointment & Management Platform
+Internship task project with patient, doctor and admin workflows for clinic management and appointment scheduling. Completed functional demo; appointments are paid for in person.
 
-A modern developer portfolio showcasing my projects, technical skills, achievements, and development journey.
+- **Stack:** React, Vite, Express, Node.js, Supabase
+- [Repository](https://github.com/akashprabhu683/medislot) · [Live demo](https://medislot-lake.vercel.app/)
 
-**Tech:** TypeScript · Next.js · React · Tailwind CSS
+### LinguaNest — Language Learning Platform
+Internship task project supporting nine languages and six learning categories, with interactive exercises, progress analytics, gamification and lesson publishing. **Currently in development.**
 
-<p>
-  <a href="https://akashprabhu-portfolio.vercel.app/">
-    <strong>Live Demo →</strong>
-  </a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/akashprabhu683/My_Portfolio">
-    <strong>View on GitHub →</strong>
-  </a>
-</p>
+- **Stack:** React, Vite, TypeScript, Tailwind CSS, Express, Supabase
+- [Repository](https://github.com/akashprabhu683/linguanest)
 
----
+## Experience & Collaborative Work
 
-## 📊 GitHub Analytics
+- **Independent Freelance Web Development (2026–Present):** Building responsive websites and practical web solutions. Handled complete frontend implementation, testing and deployment for Gurukula Tuition and Fitness Freaks through a development partnership.
+- **Stellar72 — Skills Assessment Project (Jan–May 2026):** Contributed approximately 35% of frontend development, implementing responsive UI components and predefined Q&A flows. This was a collaborative evaluation project, not employment, an internship or a founder role.
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/akashprabhu683/akashprabhu683/main/github-metrics.svg" alt="GitHub Metrics" />
-</div>
+## Education
 
-> This is a self-hosted, statically generated SVG — rebuilt every 6 hours by a GitHub Action and committed straight to this repo, so it renders with zero live third-party dependency (no external API calls, no broken-image risk from a service being down).
+**B.E. Computer Science and Engineering**  
+Jaya Engineering College · Anna University, Regulation 2021  
+2024–2028 · Third Year · CGPA: 7.96/10
 
-<details>
-<summary><strong>⚙️ How this is set up (click to expand)</strong></summary>
+## Awards & Credentials
 
-<br/>
-
-This section is powered by [`lowlighter/metrics`](https://github.com/lowlighter/metrics), run on a schedule via GitHub Actions, which renders the SVG server-side and commits it directly to this repo.
-
-**1. Workflow file** — `.github/workflows/github-metrics.yml`:
-
-```yaml
-name: GitHub Analytics
-
-on:
-  schedule:
-    - cron: '0 */6 * * *'   # refresh every 6 hours
-  workflow_dispatch:         # allows manual "Run workflow" trigger
-  push:
-    branches: [main]
-
-permissions:
-  contents: write
-
-jobs:
-  build-metrics:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: lowlighter/metrics@latest
-        with:
-          filename: github-metrics.svg
-          token: ${{ secrets.METRICS_TOKEN }}
-          base: header, activity, community, repositories
-          plugin_languages: yes
-          plugin_languages_analysis_timezone: Asia/Kolkata
-          plugin_habits: yes
-```
-
-**2. Add the required secret**
-- Go to **Settings → Secrets and variables → Actions** in this repo (`akashprabhu683/akashprabhu683`).
-- Add a secret named `METRICS_TOKEN` — a personal access token (classic, scopes: `repo`, `read:user`) works best, since it unlocks the language and activity plugins that the default `GITHUB_TOKEN` can't reach.
-
-**3. Run it once manually**
-- Go to the **Actions** tab → select **GitHub Analytics** → **Run workflow**.
-- This generates `github-metrics.svg` in the repo root for the first time. After that, it refreshes automatically every 6 hours and on every push to `main`.
-
-**4. Embed it**
-- The image tag above already points at:
-  `https://raw.githubusercontent.com/akashprabhu683/akashprabhu683/main/github-metrics.svg`
-- Because it's a `raw.githubusercontent.com` link to a file in this repo (not an external generator), it can't 404 or time out the way live badge-generator URLs sometimes do.
-
-**Notes**
-- `plugin_languages_analysis_timezone: Asia/Kolkata` sets the timezone used for activity stats — swap it if needed.
-- `base:` controls which sections render — add/remove `repositories`, `community`, `activity`, `header`.
-- `plugin_habits` gives contribution-habit stats. There's no official static-Action version of the classic streak counter — if that's wanted, the safest route is self-hosting the `github-readme-streak-stats` API on your own free deploy rather than relying on the shared public instance.
-
-</details>
+- **First Place — DeFi Track, DeFy ’26**, VIT Chennai · Team NEURVINCH17
+- **Gold Certificate — SB-ServiceNow Assessment**, 98/100 (98%), NSQF Level 5 · FutureSkills Prime / Nasscom / MeitY
+- Google Cloud — Prompt Design in Vertex AI Skill Badge
+- Google Cloud Generative AI Foundations Workshop — SmartBridge
+- MongoDB Basics for Students
+- Certificate of Contribution — VYNORAE 2026, 24-Hour Hackathon
+- Paper Powerhouse Presentation — INNOVATIA 4.0 / CODECRAFT’25
 
 ---
 
-## 🏆 Achievements
+## Connect
 
-- 🥇 **DEFY'26** — 1st Place Winner
-- 💡 **Vynorae 2026** — Hackathon Participant
-- 🔐 Developed the **Privacy Leak Detector** during Vynorae 2026
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/akashprabhu683">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="https://www.linkedin.com/in/akash-daniel-prabhu/">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://akashprabhu-portfolio.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-3B82F6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-</a>
-<a href="mailto:akashprabhu0302@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-
-</div>
-
----
-
-## 📊 GitHub Streak Stats 
-
-<div align="center">
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=akashprabhu683&theme=github-dark-blue&hide_border=true"
-    alt="GitHub Streak"
-  />
-</div>
+- **Portfolio:** https://akashprabhu-portfolio.vercel.app/
+- **LinkedIn:** https://www.linkedin.com/in/akash-daniel-prabhu/
+- **GitHub:** https://github.com/akashprabhu683
+- **Email:** akashprabhu0302@gmail.com
